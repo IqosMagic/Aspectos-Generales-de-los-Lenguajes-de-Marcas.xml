@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<biblioteca> 
+<libro> 
+<titulo>El Principito</titulo> 
+<autor>Antoine de Saint-Exupéry</autor> 
+<anio>1943</anio> 
+<genero>Fábula</genero> 
+</libro> 
+<libro> 
+<titulo>Cien años de soledad</titulo> 
+<autor>Gabriel García Márquez</autor> 
+<anio>1967</anio> 
+<genero>Realismo mágico</genero> 
+</libro> 
+<libro> 
+<titulo>1984</titulo> 
+<autor>George Orwell</autor> 
+<anio>1949</anio> 
+<genero>Distopía</genero> 
+</libro> 
+</biblioteca>

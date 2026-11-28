@@ -1,0 +1,7 @@
+<!ELEMENT biblioteca (libro+)> 
+<!ELEMENT libro (titulo, autor, anio, editorial, precio)> 
+<!ELEMENT titulo (#PCDATA)> 
+<!ELEMENT autor (#PCDATA)> 
+<!ELEMENT anio (#PCDATA)> 
+<!ELEMENT editorial (#PCDATA)> 
+<!ELEMENT <precio>12.99</precio> (#PCDATA)>
